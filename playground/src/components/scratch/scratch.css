@@ -1,0 +1,191 @@
+/* Scratch accessible components styling with high-contrast focus-visible rings */
+
+.scratch-focus-ring:focus-visible,
+.scratch-modal-close:focus-visible,
+.scratch-tab:focus-visible,
+.scratch-tabpanel:focus-visible,
+.scratch-disclosure-trigger:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Modal Dialog */
+.scratch-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(2px);
+}
+
+.scratch-modal-panel {
+  width: 100%;
+  max-width: 28rem;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  color: #0f172a;
+  padding: 1.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.scratch-modal-panel:focus {
+  outline: none;
+}
+
+.scratch-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.scratch-modal-title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.scratch-modal-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.375rem;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #334155;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.scratch-modal-close:hover {
+  background-color: #e2e8f0;
+}
+
+.scratch-modal-description {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  color: #475569;
+}
+
+.scratch-modal-body {
+  margin-top: 1rem;
+}
+
+/* Tabs */
+.scratch-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.scratch-tabs--vertical {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.scratch-tablist {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.25rem;
+}
+
+.scratch-tabs--vertical .scratch-tablist {
+  flex-direction: column;
+  border-bottom: none;
+  border-right: 1px solid #e2e8f0;
+  padding-bottom: 0;
+  padding-right: 0.5rem;
+}
+
+.scratch-tab {
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.375rem;
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: #475569;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+}
+
+.scratch-tab:hover:not(:disabled) {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.scratch-tab--active {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  border-color: #bfdbfe;
+}
+
+.scratch-tab:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.scratch-tab-panels {
+  flex: 1;
+}
+
+.scratch-tabpanel {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-size: 0.9375rem;
+}
+
+/* Disclosure */
+.scratch-disclosure {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.scratch-disclosure-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: none;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.scratch-disclosure-trigger:hover {
+  background-color: #f1f5f9;
+}
+
+.scratch-disclosure-chevron {
+  display: inline-block;
+  width: 1rem;
+  font-size: 0.875rem;
+  color: #475569;
+}
+
+.scratch-disclosure-panel {
+  padding: 0.875rem 1rem;
+  border-top: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
